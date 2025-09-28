@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xoli Delicious Takeaways</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .product-img {
+      transition: transform 0.3s ease;
+    }
+    .card-img-top {
+      position: relative;
+      overflow: hidden;
+    }
+    .default-img {
+      display: block;
+      width: 100%;
+    }
+    .hover-img {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+    }
+    .card-img-top:hover .default-img {
+      display: none;
+    }
+    .card-img-top:hover .hover-img {
+      display: block;
+    }
+    .btn-primary {
+      background-color: #d35400;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #e67e22;
+    }
+    footer {
+      background-color: #f8f9fa;
+      padding: 20px 0;
+    }
+    .logo {
+      max-height: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-5">
+    <h1 class="text-center mb-4">Welcome to <strong>Xoli Delicious Takeaways</strong></h1>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5 g-4">
+
+      <!-- Repeat this block for each product -->
+      <!-- Product 1 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/Pepperoni pizza.jpg" class="default-img" alt="Pizza">
+            <img src="images/pizza-hover.jpg" class="hover-img" alt="Pizza Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Pizza</h5>
+            <p class="card-text">R89.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/pasta.jpg" class="default-img" alt="Pasta">
+            <img src="images/pasta-hover.jpg" class="hover-img" alt="Pasta Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Pasta</h5>
+            <p class="card-text">R74.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/bread.jpg" class="default-img" alt="Bread">
+            <img src="images/bread-hover.jpg" class="hover-img" alt="Bread Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Bread</h5>
+            <p class="card-text">R29.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/chicken roast.jpg" class="default-img" alt="Chicken Roast">
+            <img src="images/chicken-roast-hover.jpg" class="hover-img" alt="Chicken Roast Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Chicken Roast</h5>
+            <p class="card-text">R109.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/cucumber salad.jpg" class="default-img" alt="Cucumber Salad">
+            <img src="images/cucumber salad-hover.jpg" class="hover-img" alt="Cucumber Salad Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Cucumber Salad</h5>
+            <p class="card-text">R49.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/fried potatoe chips.jpg" class="default-img" alt="Fried Potato Chips">
+            <img src="images/fried potatoe chips-hover.jpg" class="hover-img" alt="Fried Potato Chips Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Fried Potato Chips</h5>
+            <p class="card-text">R39.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/mint and berries smoothie.jpg" class="default-img" alt="Mint & Berries Smoothie">
+            <img src="images/mint berries smoothie-hover.jpg" class="hover-img" alt="Smoothie Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Mint & Berries Smoothie</h5>
+            <p class="card-text">R59.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/X special sauce.jpg" class="default-img" alt="X Special Sauce">
+            <img src="images/x special sauce-hover.jpg" class="hover-img" alt="Sauce Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">X Special Sauce</h5>
+            <p class="card-text">R24.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="col">
+        <div class="card h-100 text-center">
+          <div class="card-img-top">
+            <img src="images/moist-chocolate-cupcakes-5.jpg" class="default-img" alt="Cup Cakes">
+            <img src="images/moist-chocolate-cupcakes-5-hover.jpg" class="hover-img" alt="Cup Cakes Hover">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Cup Cakes</h5>
+            <p class="card-text">R34.99</p>
+            <button class="btn btn-primary">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+<div class="col">
+  <div class="card h-100 text-center">
+    <div class="card-img-top">
+      <img src="images/barbecue wings.jpg" class="default-img" alt="Barbecue Wings">
+      <img src="images/barbecue wings-hover.jpg" class="hover-img" alt="Barbecue Wings Hover">
+    </div>
+    <div class="card-body">
+      <h5 class="card-title">Barbecue Wings</h5>
+      <p class="card-text">R49.99</p>
+      <button class="btn btn-primary">Buy</button>
+    </div>
+  </div>
+</div>
+    </div> <!-- End of product grid row -->
+  </div> <!-- End of container -->
+
+  <footer class="bg-light text-dark mt-5 pt-4 pb-4">
+  <div class="container">
+    <h5 class="mb-3 text-center">Subscribe to Our Newsletter</h5>
+    <form>
+      <div class="row justify-content-center">
+        <div class="col-md-6 mb-2">
+          <input type="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+        <div class="col-md-2 mb-2">
+          <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+        </div>
+      </div>
+    </form>
+    <p class="mt-3 mb-0 text-center text-muted">© 2025 Xoli Delicious Takeaways. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
